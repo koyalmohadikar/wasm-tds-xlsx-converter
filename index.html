@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WASM Frontend</title>
+    <style>
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      section {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+
+      h2,
+      h3,
+      h6,
+      label {
+        color: white;
+      }
+
+      input,
+      button {
+        margin: 5px 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section>
+      <h5>3. excel</h5>
+      <input type="file" id="txtFile" />
+      <br /><br />
+      <button id="generateBtn">Generate Excel</button>
+      <h6>Excel Output:</h6>
+      <div id="metadataList" style="font-family: monospace"></div>
+    </section>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
